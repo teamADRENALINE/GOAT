@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 02216a79668d0414ba20a51203daf9d7
+guid: a53a38aa75c0c304d98aa87ef2695035
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2171446429502707659
-    second: BG31_0
+      213: -2245360823868339559
+    second: BG3_base_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -96,24 +96,11 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
-  - serializedVersion: 4
-    buildTarget: WebGL
-    maxTextureSize: 2048
-    resizeAlgorithm: 0
-    textureFormat: -1
-    textureCompression: 1
-    compressionQuality: 50
-    crunchedCompression: 0
-    allowsAlphaSplitting: 0
-    overridden: 0
-    ignorePlatformSupport: 0
-    androidETC2FallbackOverride: 0
-    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: BG31_0
+      name: BG3_base_0
       rect:
         serializedVersion: 2
         x: 0
@@ -128,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 53863b82af87dd1e0800000000000000
-      internalID: -2171446429502707659
+      spriteID: 99acfb42a30e6d0e0800000000000000
+      internalID: -2245360823868339559
       vertices: []
       indices: 
       edges: []
@@ -148,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      BG31_0: -2171446429502707659
+      BG3_base_0: -2245360823868339559
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
