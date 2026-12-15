@@ -8,6 +8,8 @@ TagManager:
   - EBullet
   - Frame
   - Frameb
+  - CurrentBG
+  - NotCurrentBG
   layers:
   - Default
   - TransparentFX
